@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://efancc-yun.cfd/sitemap.xml

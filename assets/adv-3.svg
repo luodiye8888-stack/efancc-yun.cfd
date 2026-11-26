@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" width="360" height="200" role="img" aria-label="全平台客户端与零日志加密协议架构示意图">
+  <rect width="360" height="200" fill="#F7F5F0"/>
+  <rect x="44" y="34" width="112" height="132" fill="#FAF8F4" stroke="#1A1A18" stroke-width="1.5"/>
+  <line x1="44" y1="62" x2="156" y2="62" stroke="#DDD9CE" stroke-width="1"/>
+  <circle cx="58" cy="48" r="3" fill="#D94626"/>
+  <circle cx="70" cy="48" r="3" fill="#1A1A18"/>
+  <text x="100" y="96" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1A1A18" font-weight="bold">零日志加密</text>
+  <text x="100" y="118" text-anchor="middle" font-family="monospace" font-size="11" fill="#6B6860">256 位传输保护</text>
+  <text x="100" y="142" text-anchor="middle" font-family="monospace" font-size="11" fill="#D94626">严格不留痕</text>
+  <path d="M156 100 L204 100" stroke="#D94626" stroke-width="2"/>
+  <polygon points="204,95 214,100 204,105" fill="#D94626"/>
+  <g fill="#FAF8F4" stroke="#1A1A18" stroke-width="1.2">
+    <rect x="220" y="34" width="96" height="28"/>
+    <rect x="220" y="69" width="96" height="28"/>
+    <rect x="220" y="104" width="96" height="28"/>
+    <rect x="220" y="139" width="96" height="28"/>
+  </g>
+  <g font-family="monospace" font-size="11" fill="#1A1A18" text-anchor="middle">
+    <text x="268" y="52">Windows 10+</text>
+    <text x="268" y="87">macOS 全系列</text>
+    <text x="268" y="122">Android 15+</text>
+    <text x="268" y="157">iOS Nextin</text>
+  </g>
+</svg>
